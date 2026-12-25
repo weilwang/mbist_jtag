@@ -1,0 +1,9 @@
+*.vcd
+*.vvp
+*.log
+*.key
+simv*
+csrc/
+xcelium.d/
+ucli.key
+*.daidir/
